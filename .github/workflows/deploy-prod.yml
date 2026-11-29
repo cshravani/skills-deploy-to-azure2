@@ -10,7 +10,7 @@ env:
   ###############################################
   ### Replace cshravani with GitHub username ###
   ###############################################
-  DOCKER_IMAGE_NAME: <username>-azure-ttt
+  DOCKER_IMAGE_NAME: cshravani-azure-ttt
   AZURE_WEBAPP_NAME: cshravani-ttt-app
   ###############################################
 
